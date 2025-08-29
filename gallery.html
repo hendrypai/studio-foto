@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Photo Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">PhotoStudio</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="promo.html">Promo</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="panel.html">Management</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="gallery-hero">
+            <h1>Portfolio Gallery</h1>
+            <p class="subtitle">Koleksi karya terbaik kami dalam berbagai kategori fotografi</p>
+        </section>
+
+        <section class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="wedding">Wedding</button>
+            <button class="filter-btn" data-filter="family">Family</button>
+            <button class="filter-btn" data-filter="product">Product</button>
+            <button class="filter-btn" data-filter="corporate">Corporate</button>
+            <button class="filter-btn" data-filter="event">Event</button>
+        </section>
+
+        <section class="gallery-grid" id="portfolio-gallery">
+            <div class="gallery-item" data-category="wedding">
+                <div class="gallery-image">
+                    <div class="placeholder-image">💒</div>
+                    <div class="gallery-overlay">
+                        <h3>Pernikahan Elegant</h3>
+                        <p>Wedding Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="wedding">
+                <div class="gallery-image">
+                    <div class="placeholder-image">💍</div>
+                    <div class="gallery-overlay">
+                        <h3>Pre-Wedding Romantic</h3>
+                        <p>Pre-Wedding Session</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="family">
+                <div class="gallery-image">
+                    <div class="placeholder-image">👨‍👩‍👧‍👦</div>
+                    <div class="gallery-overlay">
+                        <h3>Keluarga Bahagia</h3>
+                        <p>Family Portrait</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="family">
+                <div class="gallery-image">
+                    <div class="placeholder-image">👶</div>
+                    <div class="gallery-overlay">
+                        <h3>Baby Portrait</h3>
+                        <p>Newborn Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="product">
+                <div class="gallery-image">
+                    <div class="placeholder-image">📱</div>
+                    <div class="gallery-overlay">
+                        <h3>Gadget Collection</h3>
+                        <p>Product Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="product">
+                <div class="gallery-image">
+                    <div class="placeholder-image">👗</div>
+                    <div class="gallery-overlay">
+                        <h3>Fashion Catalog</h3>
+                        <p>Fashion Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="corporate">
+                <div class="gallery-image">
+                    <div class="placeholder-image">💼</div>
+                    <div class="gallery-overlay">
+                        <h3>Professional Headshots</h3>
+                        <p>Corporate Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="corporate">
+                <div class="gallery-image">
+                    <div class="placeholder-image">🏢</div>
+                    <div class="gallery-overlay">
+                        <h3>Office Environment</h3>
+                        <p>Corporate Event</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="event">
+                <div class="gallery-image">
+                    <div class="placeholder-image">🎂</div>
+                    <div class="gallery-overlay">
+                        <h3>Birthday Celebration</h3>
+                        <p>Event Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="event">
+                <div class="gallery-image">
+                    <div class="placeholder-image">🎓</div>
+                    <div class="gallery-overlay">
+                        <h3>Graduation Day</h3>
+                        <p>Graduation Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="wedding">
+                <div class="gallery-image">
+                    <div class="placeholder-image">💐</div>
+                    <div class="gallery-overlay">
+                        <h3>Wedding Details</h3>
+                        <p>Detail Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="family">
+                <div class="gallery-image">
+                    <div class="placeholder-image">🎈</div>
+                    <div class="gallery-overlay">
+                        <h3>Kids Portrait</h3>
+                        <p>Children Photography</p>
+                        <button class="view-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>

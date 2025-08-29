@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Photo Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">PhotoStudio</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="promo.html">Promo</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="panel.html">Management</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact-hero">
+            <h1>Hubungi Kami</h1>
+            <p class="subtitle">Siap membantu mewujudkan foto impian Anda</p>
+        </section>
+        
+        <section class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h3>Alamat Studio</h3>
+                        <p>Jl. Fotografi Raya No. 123<br>
+                        Kelurahan Kreatif, Kecamatan Seni<br>
+                        Jakarta Selatan 12345</p>
+                        <small>Dekat dengan stasiun MRT Blok M</small>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-details">
+                        <h3>Telepon & WhatsApp</h3>
+                        <p class="phone-number" data-phone="+6221234567890">+62 21 1234 5678</p>
+                        <p class="whatsapp-number" data-whatsapp="6281234567890">+62 812 3456 7890 (WhatsApp)</p>
+                        <button class="whatsapp-btn" data-number="6281234567890">💬 Chat WhatsApp</button>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@studiofoto.com">info@studiofoto.com</a><br>
+                        <a href="mailto:booking@studiofoto.com">booking@studiofoto.com</a></p>
+                        <small>Respon dalam 24 jam</small>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">🕒</div>
+                    <div class="contact-details">
+                        <h3>Jam Operasional</h3>
+                        <p>Senin - Jumat: 09.00 - 18.00<br>
+                        Sabtu: 09.00 - 16.00<br>
+                        Minggu: Appointment Only</p>
+                        <small>Konsultasi gratis setiap hari</small>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">🌐</div>
+                    <div class="contact-details">
+                        <h3>Media Sosial</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link instagram">📷 @studiofotopro</a>
+                            <a href="#" class="social-link facebook">📘 Studio Foto Profesional</a>
+                            <a href="#" class="social-link youtube">📺 Studio Foto Channel</a>
+                            <a href="#" class="social-link tiktok">🎵 @studiofototiktok</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">💰</div>
+                    <div class="contact-details">
+                        <h3>Informasi Pembayaran</h3>
+                        <p>• DP minimal 30% untuk booking<br>
+                        • Transfer Bank / E-wallet<br>
+                        • Cash on delivery tersedia</p>
+                        <small>Harga sudah termasuk PPN</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h2>Kirim Pesan</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Nomor Telepon *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Layanan yang Diminati *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Pilih Layanan</option>
+                            <option value="wedding">Wedding Photography</option>
+                            <option value="family">Family Portrait</option>
+                            <option value="product">Product Photography</option>
+                            <option value="portrait">Professional Portrait</option>
+                            <option value="other">Lainnya</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date">Tanggal Acara (Opsional)</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Pesan *</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Ceritakan detail kebutuhan fotografi Anda..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-button">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+        
+        <section class="map-section">
+            <h2>Lokasi Studio</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-header">
+                        <h3>🗺️ Studio Foto Profesional</h3>
+                        <p>Jl. Fotografi Raya No. 123, Jakarta Selatan</p>
+                    </div>
+                    <div class="map-features">
+                        <div class="map-feature">
+                            <span class="feature-icon">🚇</span>
+                            <div class="feature-text">
+                                <strong>Transportasi Umum</strong>
+                                <p>5 menit jalan kaki dari MRT Blok M</p>
+                            </div>
+                        </div>
+                        <div class="map-feature">
+                            <span class="feature-icon">🅿️</span>
+                            <div class="feature-text">
+                                <strong>Parkir Gratis</strong>
+                                <p>Area parkir luas untuk mobil & motor</p>
+                            </div>
+                        </div>
+                        <div class="map-feature">
+                            <span class="feature-icon">🏢</span>
+                            <div class="feature-text">
+                                <strong>Landmark</strong>
+                                <p>Seberang Mall Blok M Square</p>
+                            </div>
+                        </div>
+                        <div class="map-feature">
+                            <span class="feature-icon">♿</span>
+                            <div class="feature-text">
+                                <strong>Akses Mudah</strong>
+                                <p>Ramah untuk penyandang disabilitas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-actions">
+                        <button class="map-btn" onclick="openGoogleMaps()">📍 Buka di Google Maps</button>
+                        <button class="map-btn" onclick="getDirections()">🧭 Petunjuk Arah</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="quick-contact">
+            <div class="quick-contact-content">
+                <h2>Butuh Konsultasi Cepat?</h2>
+                <p>Tim kami siap membantu Anda 24/7 melalui WhatsApp</p>
+                <div class="quick-actions">
+                    <button class="quick-whatsapp" data-number="6281234567890" data-message="Halo! Saya ingin konsultasi tentang layanan fotografi.">💬 Chat Sekarang</button>
+                    <button class="quick-call" data-phone="+6221234567890">📞 Telepon Langsung</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>

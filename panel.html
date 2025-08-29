@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Management - Photo Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">PhotoStudio</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="promo.html">Promo</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="panel.html">Management</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-lock"></i> Admin Login</h2>
+                <span class="close">&times;</span>
+            </div>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username"><i class="fas fa-user"></i> Username</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-key"></i> Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="login-btn">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <!-- Management Hero Section -->
+        <section class="management-hero">
+            <div class="hero-content">
+                <h1><i class="fas fa-cogs"></i> Portfolio Management</h1>
+                <p>Kelola portfolio dan konten website Anda dengan mudah</p>
+                <div class="admin-status">
+                    <span id="admin-status-text">Belum Login</span>
+                    <button id="logout-btn" class="logout-btn" style="display: none;">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Management Dashboard -->
+        <section id="management-dashboard" class="management-dashboard" style="display: none;">
+            <div class="dashboard-container">
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-images"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="total-items">0</h3>
+                            <p>Total Portfolio</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>1,234</h3>
+                            <p>Total Views</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>567</h3>
+                            <p>Total Likes</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="last-updated">Today</h3>
+                            <p>Last Updated</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add Portfolio Form -->
+                <div class="management-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-plus-circle"></i> Tambah Portfolio Baru</h2>
+                        <button id="toggle-form" class="toggle-btn">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div id="portfolio-form-container" class="form-container">
+                        <form id="portfolio-form" class="portfolio-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="portfolio-title"><i class="fas fa-heading"></i> Judul Portfolio</label>
+                                    <input type="text" id="portfolio-title" name="title" placeholder="Masukkan judul portfolio" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="portfolio-category"><i class="fas fa-tags"></i> Kategori</label>
+                                    <select id="portfolio-category" name="category" required>
+                                        <option value="">Pilih Kategori</option>
+                                        <option value="wedding">Wedding</option>
+                                        <option value="family">Family</option>
+                                        <option value="product">Product</option>
+                                        <option value="corporate">Corporate</option>
+                                        <option value="event">Event</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="portfolio-description"><i class="fas fa-align-left"></i> Deskripsi</label>
+                                <textarea id="portfolio-description" name="description" placeholder="Masukkan deskripsi portfolio" rows="4" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="portfolio-image"><i class="fas fa-image"></i> Upload Gambar</label>
+                                <div class="file-upload">
+                                    <input type="file" id="portfolio-image" name="image" accept="image/*" required>
+                                    <div class="file-upload-design">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <p>Klik untuk upload atau drag & drop</p>
+                                        <span>PNG, JPG, JPEG (Max 5MB)</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-save"></i> Simpan Portfolio
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Portfolio List -->
+                <div class="management-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-list"></i> Daftar Portfolio</h2>
+                        <div class="section-actions">
+                            <button id="refresh-list" class="action-btn">
+                                <i class="fas fa-sync-alt"></i> Refresh
+                            </button>
+                            <select id="filter-category" class="filter-select">
+                                <option value="">Semua Kategori</option>
+                                <option value="wedding">Wedding</option>
+                                <option value="family">Family</option>
+                                <option value="product">Product</option>
+                                <option value="corporate">Corporate</option>
+                                <option value="event">Event</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div id="portfolio-list" class="portfolio-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access Denied Section -->
+        <section id="access-denied" class="access-denied">
+            <div class="access-content">
+                <i class="fas fa-lock"></i>
+                <h2>Akses Terbatas</h2>
+                <p>Halaman ini hanya dapat diakses oleh administrator</p>
+                <button id="login-trigger" class="login-trigger-btn">
+                    <i class="fas fa-sign-in-alt"></i> Login sebagai Admin
+                </button>
+            </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>
